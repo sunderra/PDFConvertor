@@ -1,0 +1,30 @@
+The folder for this project is:
+C:\Users\sunde\Documents\Teaching\PHD\AI\CODE\pythonProject
+
+1. Note this uses an old NUMPY version 1.26.4 as PYINSTALLER does not seem to work with new versions
+The modules and site packages are in the GLOBAL C:\PROGRAM FILES\PYTHON312 folders for which
+You must use the Terminal (ADMIN) command for all PIP installs.
+Otherwise, it will install it in the appdata/roaming user folder
+
+You will need to install the following:
+pip install Spire.Pdf.Free
+pip install Spire.Xls.Free
+pip install Spire.Doc.Free
+pip install ttkthemes     <= this provides a set of different themes to use with TKINTER https://ttkthemes.readthedocs.io/en/latest/themes.html
+
+1. Inside Pycharm open a Terminal window
+
+2. To create an EXE for PDF2EXCEL do the following (if you used Pycharm you can skip this):
+CD C:\Users\sunde\Documents\Teaching\PHD\AI\CODE\pythonProject\
+
+2.Delete any previous DIST, BUILD folders and any .spec FILES
+
+3. Then run:
+PyInstaller --onefile --collect-data ttkthemes --collect-data spire PDFConvertor.py
+
+Dont use the -w version as it hides the console out and the resulting EXE is getting flagged as a virus by
+anti-virus software
+
+4. This will create the PDFConvertor.exe file in the DIST folder
+
+
